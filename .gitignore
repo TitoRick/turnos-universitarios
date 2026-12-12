@@ -1,4 +1,18 @@
+# Entorno y temporales
 .venv/
 __pycache__/
+*.pyc
+.pytest_cache/
+
+# Bases locales
 *.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Configuración sensible
 .env
+.env.*
+!.env.example
+.vscode/
+*.log
